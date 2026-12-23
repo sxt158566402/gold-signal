@@ -1,38 +1,38 @@
 {
   "ticker": {
-    "lastPrice": "3592.18",
-    "priceChange": "-16.88",
-    "priceChangePercent": "-0.47",
-    "highPrice": 3611.25,
+    "lastPrice": "3587.9",
+    "priceChange": "-19.59",
+    "priceChangePercent": "-0.55",
+    "highPrice": 3607.6,
     "lowPrice": 3554.06,
-    "volume": "83.36"
+    "volume": "84.51"
   },
   "strategy": {
     "signal": "waiting",
-    "price": 3592.18,
-    "reason": "24h:-2.9% | RSI(4h):46 RSI(1h):57 | ATR:35 | \u975e\u6a2a\u76d8(2/4)",
+    "price": 3587.9,
+    "reason": "24h:-2.5% | RSI(4h):46 RSI(1h):63 | ATR:36 | \u975e\u6a2a\u76d8(2/4)",
     "indicators": {
-      "rsi": 57.3,
-      "ema7": 3641.01,
-      "ema25": 3624.64,
-      "bbUpper": 3658.51,
-      "bbMiddle": 3626.78,
-      "bbLower": 3595.05,
-      "volatility": 1.06,
+      "rsi": 63.2,
+      "ema7": 3630.86,
+      "ema25": 3615.9,
+      "bbUpper": 3644.9,
+      "bbMiddle": 3617.12,
+      "bbLower": 3589.33,
+      "volatility": 25.55,
       "stable": false
     },
     "h4": {
-      "rsi": 46.4,
-      "ema7": 3664.12,
-      "ema25": 3657.96,
-      "atr": 35.1,
-      "h24_change": -2.91,
+      "rsi": 45.9,
+      "ema7": 3669.81,
+      "ema25": 3658.78,
+      "atr": 35.56,
+      "h24_change": -2.5,
       "oscillating": false,
       "osc_score": 2,
       "stopLoss": 0,
       "takeProfit": 0
     }
   },
-  "timestamp": 1797981397333,
+  "timestamp": 1797996262388,
   "source": "github-actions-v3"
 }
